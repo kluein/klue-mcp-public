@@ -1,6 +1,6 @@
 ---
 name: research
-description: Use for Klue questions that need fresh evidence beyond a sufficient curated answer: competitive research, source-backed claims or quotes, account and opportunity investigation, recent changes, win/loss analysis, counts, trends, or comprehensive comparisons.
+description: "Use for Klue questions that need fresh evidence beyond a sufficient curated answer: competitive research, source-backed claims or quotes, account and opportunity investigation, recent changes, win/loss analysis, counts, trends, or comprehensive comparisons."
 ---
 
 # Klue Research
@@ -86,9 +86,6 @@ enumeration.
   the query unfiltered. Preserve the user's query and stop once evidence is
   sufficient. Do not widen a rejected category, invalid parameter, or
   permission-bound query.
-- Use public web research only when the user asks for public sources or a
-  current public fact is unavailable in Klue. It never substitutes for
-  proprietary deal, call, message, or win/loss evidence.
 
 ## Stop conditions
 

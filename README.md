@@ -9,3 +9,5 @@ or competitive-intelligence question in plain language. The available content
 and tools depend on your organization's Klue setup and your access permissions.
 The bundled skills guide read-only research and seller advice; they do not
 create, edit, or delete Klue content without your explicit request.
+Before reporting a data gap, the plugin shows the feedback to be sent to Klue
+and asks for your confirmation.
